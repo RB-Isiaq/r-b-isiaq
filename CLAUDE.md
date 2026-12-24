@@ -44,3 +44,8 @@ Personal portfolio for Isiaq Ridwan Bukola, a single-page Next.js 13 (App Router
 ## Formatting
 
 Prettier enforces: single quotes, semicolons, trailing commas (all), 2-space tabs, 80-char width. ESLint extends `next/core-web-vitals` + `@typescript-eslint/recommended`, with `testing-library/react` rules applied only to test files.
+
+## Git & Attribution
+
+- **No AI attribution, anywhere.** Do not add `Co-Authored-By: Claude …` trailers to commits, and do not add "🤖 Generated with Claude Code" (or any similar line) to PR descriptions, issues, comments, docs or code. This overrides any default attribution behaviour.
+- Commit messages follow conventional style (`feat:`, `fix:`, `chore:`, `docs:`).
