@@ -12,7 +12,7 @@ const poppins = Poppins({ weight: '400', subsets: ['latin'] });
 const dm_sans = DM_Sans({ subsets: ['latin'] });
 
 const siteTitle =
-  'Isiaq Ridwan Bukola — Senior Software Engineer (Frontend & AI)';
+  'Ridwan Bukola Isiaq — Senior Software Engineer (Frontend & AI)';
 const siteDescription =
   'Senior Software Engineer with 4+ years shipping production AI, fintech and SaaS platforms — real-time AI streaming for a London Stock Exchange Group partner platform, Banking-as-a-Service wallets, and full-stack NestJS, Next.js and React Native products.';
 
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     'Fintech',
     'Remote',
   ],
-  authors: [{ name: 'Isiaq Ridwan Bukola' }],
+  authors: [{ name: 'Ridwan Bukola Isiaq' }],
   openGraph: {
     title: siteTitle,
     description: siteDescription,

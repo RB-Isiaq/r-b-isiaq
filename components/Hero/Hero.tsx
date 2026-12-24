@@ -15,7 +15,7 @@ const Hero = () => {
 
         <div>
           <h1 className={styles.name} data-testid={TestId.HERO_NAME}>
-            Isiaq Ridwan <span>Bukola</span>
+            Ridwan Bukola <span>Isiaq</span>
           </h1>
           <h2 className={styles.role}>
             Senior Software Engineer · Frontend &amp; AI Products
@@ -24,9 +24,9 @@ const Hero = () => {
 
         <p className={styles.summary}>
           I architect and ship production software for AI, fintech and SaaS
-          companies — from real-time AI strategy streaming on a London Stock
-          Exchange Group partner platform to Banking-as-a-Service wallets and a
-          multi-tenant SaaS I built end to end across API, web and mobile.
+          companies: real-time AI strategy streaming on a London Stock Exchange
+          Group partner platform, Banking-as-a-Service wallets, and a
+          multi-tenant SaaS built end to end across API, web and mobile.
         </p>
 
         <dl className={styles.stats} data-testid={TestId.HERO_STATS}>
@@ -88,7 +88,7 @@ const Hero = () => {
         <div className={styles.backdrop} />
         <Image
           src={Profile || '/placeholder.svg'}
-          alt="Isiaq"
+          alt="Ridwan Bukola Isiaq"
           className={styles.image}
           width={400}
           height={500}

@@ -13,10 +13,9 @@ export interface IHeroStat {
 export const content = {
   stacks: ['React', 'Next.js', 'TypeScript', 'Node.js', 'NestJS', 'LLM APIs'],
   stats: [
-    { value: '4+', label: 'years shipping production software' },
-    { value: 'LSEG', label: 'partner platform I engineer' },
+    { value: '4+', label: 'Years shipping production software' },
+    { value: 'LSEG', label: 'Partner platform: TradeTutor' },
     { value: '180s', label: 'AI jobs streamed live over SSE' },
-    { value: '5', label: 'production sites running AI assistants' },
   ] as IHeroStat[],
   domains: [
     'AI Products',
