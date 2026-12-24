@@ -4,7 +4,7 @@ export const TestId = {
   // Google Doc PDF export — downloads the latest CV. Requires the doc to stay
   // shared as "Anyone with the link → Viewer" (NOT editor).
   RESUME_URL:
-    'https://docs.google.com/document/d/1Z4IZqrCdMqYOAoCvt36Wl7Gg8km8BHuvY7EoDAFkxO8/export?format=pdf',
+    'https://docs.google.com/document/d/1iUh-cfGE6V4bh1jiTqfTDQnZP4NG7aBSBKMqpt0QvFE/export?format=pdf',
 };
 
 export const certifications = [
