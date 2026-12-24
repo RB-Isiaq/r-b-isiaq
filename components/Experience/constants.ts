@@ -42,7 +42,7 @@ export const experience: IExperience[] = [
       'React Query',
       'Stripe',
     ],
-    note: 'Employee of the Year · Team Player · Culture Champion (2025)',
+    note: 'Employee of the Year & Team Player (2025) · Culture Champion (2025, 2026)',
   },
   {
     id: 2,

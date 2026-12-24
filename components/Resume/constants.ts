@@ -20,7 +20,7 @@ export const certifications = [
 ];
 
 export const recognition = [
-  'Employee of the Year, Team Player & Culture Champion — Analytics Intelligence (2025)',
+  'Employee of the Year & Team Player (2025), Culture Champion (2025, 2026) — Analytics Intelligence',
   'Mentor — Uptick Talent Fellowship (2025 – Present)',
   'Tutor — The Mouthpiece Techsphere (2025 – Present)',
 ];
