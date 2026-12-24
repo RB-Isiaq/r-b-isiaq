@@ -10,25 +10,36 @@ const Hero = () => {
       <div className={styles.details}>
         <div className={styles.greetings}>
           <span className={styles.status} />
-          Open to frontend engineering roles
+          Open to senior engineering roles · Remote
         </div>
 
         <div>
           <h1 className={styles.name} data-testid={TestId.HERO_NAME}>
             Isiaq Ridwan <span>Bukola</span>
           </h1>
-          <h2 className={styles.role}>Frontend Software Engineer</h2>
+          <h2 className={styles.role}>
+            Senior Software Engineer · Frontend &amp; AI Products
+          </h2>
         </div>
 
         <p className={styles.summary}>
-          I build production-grade frontend for fintech, AI, healthcare and
-          mobility platforms. 3+ years shipping scalable, user-focused products
-          with React, Next.js and TypeScript — from a London Stock
-          Exchange–backed trading platform to Banking-as-a-Service wallets.
+          I architect and ship production software for AI, fintech and SaaS
+          companies — from real-time AI strategy streaming on a London Stock
+          Exchange Group partner platform to Banking-as-a-Service wallets and a
+          multi-tenant SaaS I built end to end across API, web and mobile.
         </p>
 
+        <dl className={styles.stats} data-testid={TestId.HERO_STATS}>
+          {content.stats.map((stat) => (
+            <div key={stat.label} className={styles.stat}>
+              <dt>{stat.value}</dt>
+              <dd>{stat.label}</dd>
+            </div>
+          ))}
+        </dl>
+
         <div className={styles.profession}>
-          <h3 className={styles.label}>Core stack</h3>
+          <h3 className={styles.label}>Daily drivers</h3>
           <div className={styles.tags}>
             {content.stacks.map((tech, index) => (
               <span
@@ -44,7 +55,7 @@ const Hero = () => {
 
         <div className={styles.cta}>
           <Link href="/#projects" className={styles.primary}>
-            View My Work
+            See Selected Work
           </Link>
           <Link href="/resume" className={styles.secondary}>
             <span>Résumé</span>
@@ -98,14 +109,14 @@ const Hero = () => {
             <div className={styles.content}>
               <span>{'const engineer = {'}</span>
               <span className={styles.line}>
-                {'role: "Frontend Engineer",'}
+                {'role: "Senior Software Engineer",'}
               </span>
-              <span className={styles.line}>{'experience: "3+ years",'}</span>
+              <span className={styles.line}>{'experience: "4+ years",'}</span>
               <span className={styles.line}>
-                {'domains: ["fintech", "AI", "mobility"],'}
+                {'focus: ["AI products", "fintech", "SaaS"],'}
               </span>
               <span className={styles.line}>
-                {'stack: ["React", "Next.js", "TS"],'}
+                {'stack: ["React", "Next.js", "Node", "LLMs"],'}
               </span>
               <span>{'};'}</span>
             </div>

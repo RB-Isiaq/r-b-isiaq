@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import ProjectCard from './ProjectCard';
-import { TestId, projectTimeline, types } from './constants';
+import { TestId, projectTimeline, typeLabels, types } from './constants';
 import styles from './Projects.module.scss';
 
 const Projects = () => {
@@ -19,8 +19,12 @@ const Projects = () => {
       data-testid={TestId.PROJECTS_ID}
     >
       <h1 className={styles.heading}>
-        <span>My </span> Projects
+        Selected <span>Work</span>
       </h1>
+      <p className={styles.subheading}>
+        Production platforms I&apos;ve engineered for employers and clients —
+        and the products I build independently.
+      </p>
 
       <div className={styles.tabs}>
         {types.map((type) => (
@@ -29,7 +33,7 @@ const Projects = () => {
             className={`${styles.tab} ${filter === type ? styles.active : ''}`}
             onClick={() => setFilter(type as 'all' | 'client' | 'personal')}
           >
-            {`${type} (${
+            {`${typeLabels[type]} (${
               projectTimeline.filter((t) =>
                 type === 'all' ? true : t.type === type,
               ).length

@@ -1,7 +1,9 @@
 /* eslint-disable react/no-unescaped-entities */
 import { Mail, Phone, Github, Linkedin, File } from 'lucide-react';
 import './Resume.scss';
-import { TestId } from './constants';
+import { experience } from '@/components/Experience/constants';
+import { stackGroups } from '@/components/About/constants';
+import { TestId, certifications, keyProjects, recognition } from './constants';
 
 export default function Resume() {
   return (
@@ -11,7 +13,9 @@ export default function Resume() {
           <div className="header-content">
             <div>
               <h1 className="name">RIDWAN BUKOLA ISIAQ</h1>
-              <h2 className="title">Front End Software Engineer</h2>
+              <h2 className="title">
+                Senior Software Engineer · Frontend &amp; AI
+              </h2>
             </div>
             <div className="contact-info">
               <div className="contact-item">
@@ -55,194 +59,63 @@ export default function Resume() {
         <section className="section">
           <h3 className="section-title">PROFESSIONAL SUMMARY</h3>
           <p className="section-content">
-            Frontend Software Engineer with 3+ years building production web
-            applications across fintech, AI, healthcare and mobility — including
-            a London Stock Exchange–backed trading platform and
-            Banking-as-a-Service wallets. I work primarily in React, Next.js and
-            TypeScript, and increasingly React Native mobile apps and NestJS
-            APIs, collaborating across product, design and engineering to ship
-            performant, accessible and maintainable products.
+            Senior Software Engineer with 4+ years building production software
+            across AI, fintech, SaaS, mobility, healthcare and education
+            technology. I designed the SSE streaming pipeline behind AI strategy
+            generation on TradeTutor, a London Stock Exchange Group partner
+            platform; shipped AI assistants across 5 production websites; and
+            built Banking-as-a-Service wallets, KYC onboarding and Stripe
+            billing. I work across the stack — React, Next.js and TypeScript on
+            the frontend, NestJS and PostgreSQL on the backend, React Native on
+            mobile — and provide technical leadership through architecture, code
+            review and mentoring.
           </p>
         </section>
 
         <section className="section">
           <h3 className="section-title">PROFESSIONAL EXPERIENCE</h3>
 
-          <div className="experience-item">
-            <div className="experience-header">
-              <div>
-                <h4 className="job-title">
-                  Frontend Developer <span className="job-type">Full-time</span>
-                </h4>
-                <h5 className="company">Analytics Intelligence</h5>
+          {experience.map((job) => (
+            <div className="experience-item" key={job.id}>
+              <div className="experience-header">
+                <div>
+                  <h4 className="job-title">
+                    {job.role} <span className="job-type">{job.type}</span>
+                  </h4>
+                  <h5 className="company">
+                    {job.company}
+                    {job.product ? ` — ${job.product}` : ''}
+                  </h5>
+                </div>
+                <div className="job-meta">
+                  <div>{job.period}</div>
+                  <div>{job.location}</div>
+                </div>
               </div>
-              <div className="job-meta">
-                <div>12/2023 - Present</div>
-                <div>Remote — Lagos, Nigeria</div>
-              </div>
+              <ul className="job-duties">
+                {job.highlights.map((highlight) => (
+                  <li key={highlight}>{highlight}</li>
+                ))}
+              </ul>
             </div>
-            <ul className="job-duties">
-              <li>
-                Built frontend for{' '}
-                <a
-                  href="https://www.londonstockexchange.com/personal-investing/tools/tradetutor-strategy-simulator/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  TradeTutor
-                </a>
-                , a trading-education platform launched in partnership with the
-                London Stock Exchange Group — scaling from a 500-user beta to a
-                student program across 20+ schools with live trading,
-                signalling, leaderboards and virtual-wallet credits.
-              </li>
-              <li>
-                Built AI-powered chatbot systems across 5 company websites,
-                integrated with the Pulse API to track key product events and
-                improve customer interaction and discovery.
-              </li>
-              <li>
-                Developed a certificate verification system supporting AI
-                Academy students and training programs.
-              </li>
-              <li>
-                Drove UX, SEO and performance improvements, raising Lighthouse
-                scores to 90+ with responsive, cross-browser-compatible
-                interfaces.
-              </li>
-              <li>
-                Contribute to sprint planning, code reviews and frontend
-                architecture discussions.
-              </li>
-            </ul>
-          </div>
-
-          <div className="experience-item">
-            <div className="experience-header">
-              <div>
-                <h4 className="job-title">
-                  Frontend Engineer <span className="job-type">Contract</span>
-                </h4>
-                <h5 className="company">SimpliRide</h5>
-              </div>
-              <div className="job-meta">
-                <div>10/2025 - Present</div>
-                <div>Remote — Lagos, Nigeria</div>
-              </div>
-            </div>
-            <ul className="job-duties">
-              <li>
-                Built the internal admin platform used by the operations team to
-                run a ride-hailing service with thousands of drivers and riders
-                — analytics dashboards, trip and transaction management, fare
-                configuration, driver/rider operations and reporting.
-              </li>
-              <li>
-                Collaborate cross-functionally to improve usability,
-                responsiveness and frontend performance across the platform.
-              </li>
-            </ul>
-          </div>
-
-          <div className="experience-item">
-            <div className="experience-header">
-              <div>
-                <h4 className="job-title">Frontend Engineer</h4>
-                <h5 className="company">TIMA / Endow</h5>
-              </div>
-              <div className="job-meta">
-                <div>09/2024 - 12/2025</div>
-                <div>Lagos, Nigeria</div>
-              </div>
-            </div>
-            <ul className="job-duties">
-              <li>
-                Developed frontend for{' '}
-                <a
-                  href="https://app.getendow.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Endow
-                </a>
-                , a creator-focused financial management platform tracking
-                revenue across YouTube, Shopify, Patreon, Gumroad and more —
-                used by a growing base of creators.
-              </li>
-              <li>
-                Built Banking-as-a-Service wallet features — NGN & USD virtual
-                accounts, cards, currency conversion and transfers — on a
-                platform that has processed significant transaction volume.
-              </li>
-              <li>
-                Implemented storefront and checkout experiences with payment
-                integrations via Flutterwave/Stripe.
-              </li>
-              <li>
-                Built invoicing, custom payment links, budgeting and
-                expense-tracking features.
-              </li>
-            </ul>
-          </div>
-
-          <div className="experience-item">
-            <div className="experience-header">
-              <div>
-                <h4 className="job-title">Freelance Frontend Engineer</h4>
-                <h5 className="company">Independent</h5>
-              </div>
-              <div className="job-meta">
-                <div>11/2022 - Present</div>
-                <div>Remote</div>
-              </div>
-            </div>
-            <ul className="job-duties">
-              <li>
-                Built production-ready applications across healthcare and
-                operations-management domains.
-              </li>
-              <li>
-                Contributed to AccessCare, a healthcare platform improving
-                access to digital healthcare services.
-              </li>
-              <li>
-                Developed frontend solutions for LekkiPort operational
-                management systems supporting data-driven business workflows.
-              </li>
-            </ul>
-          </div>
+          ))}
         </section>
 
         <div className="skills-grid">
           <section className="skill-section">
             <h3 className="skill-title">TECHNICAL SKILLS</h3>
-            <div className="skill-tags">
-              <span className="skill-tag">JavaScript</span>
-              <span className="skill-tag">TypeScript</span>
-              <span className="skill-tag">Python</span>
-              <span className="skill-tag">React</span>
-              <span className="skill-tag">Next.js</span>
-              <span className="skill-tag">Redux</span>
-              <span className="skill-tag">React Native</span>
-              <span className="skill-tag">Expo</span>
-              <span className="skill-tag">TailwindCSS</span>
-              <span className="skill-tag">Node.js</span>
-              <span className="skill-tag">Express.js</span>
-              <span className="skill-tag">NestJS</span>
-              <span className="skill-tag">PostgreSQL</span>
-              <span className="skill-tag">MongoDB</span>
-            </div>
-
-            <h4 className="skill-subtitle">Tools & Practices</h4>
-            <div className="skill-tags">
-              <span className="skill-tag">Git</span>
-              <span className="skill-tag">Docker</span>
-              <span className="skill-tag">Firebase</span>
-              <span className="skill-tag">Figma</span>
-              <span className="skill-tag">CI/CD</span>
-              <span className="skill-tag">REST APIs</span>
-              <span className="skill-tag">Agile</span>
-            </div>
+            {stackGroups.map((group) => (
+              <div key={group.id}>
+                <h4 className="skill-subtitle">{group.label}</h4>
+                <div className="skill-tags">
+                  {group.items.map((item) => (
+                    <span key={item} className="skill-tag">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
           </section>
 
           <section className="skill-section">
@@ -255,74 +128,43 @@ export default function Resume() {
             </div>
 
             <div>
-              <h4 className="skill-subtitle">Community & Leadership</h4>
+              <h4 className="skill-subtitle">Certifications</h4>
               <ul className="internship-list">
-                <li>Mentor — Uptick Talent Fellowship (2025 - Present)</li>
-                <li>Tutor — The Mouthpiece Techsphere (2025 - Present)</li>
-                <li>GDG DevFest Ilorin (2023) · Kwara Build (2022)</li>
+                {certifications.map((cert) => (
+                  <li key={cert.label}>
+                    <a href={cert.href} target="_blank" rel="noopener">
+                      {cert.label}
+                    </a>
+                  </li>
+                ))}
               </ul>
             </div>
 
             <div>
-              <h4 className="skill-subtitle">Awards</h4>
+              <h4 className="skill-subtitle">Leadership & Recognition</h4>
               <ul className="internship-list">
-                <li>Employee of the Year — Analytics Intelligence (2025)</li>
-                <li>Team Player Award — Analytics Intelligence (2025)</li>
-                <li>Culture Champion Award — Analytics Intelligence (2025)</li>
+                {recognition.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
               </ul>
             </div>
           </section>
 
           <section className="skill-section">
             <h3 className="skill-title">KEY PROJECTS</h3>
-
-            <div className="project-item">
-              <a
-                href="https://irb-forge-fe.vercel.app/"
-                target="_blank"
-                className="project-title"
-                rel="noopener"
-              >
-                IRB Forge
-              </a>
-              <p className="project-description">
-                A multi-tenant SaaS platform for mentorship communities, built
-                end to end across a NestJS API, a Next.js web client and a React
-                Native mobile app with native push notifications.
-              </p>
-            </div>
-
-            <div className="project-item">
-              <a
-                href="https://www.londonstockexchange.com/personal-investing/tools/tradetutor-strategy-simulator/"
-                target="_blank"
-                className="project-title"
-                rel="noopener"
-              >
-                TradeTutor
-              </a>
-              <p className="project-description">
-                A tutor-based trading education platform built with the London
-                Stock Exchange Group, simulating strategies across hundreds of
-                instruments.
-              </p>
-            </div>
-
-            <div className="project-item">
-              <a
-                href="https://app.getendow.com/"
-                target="_blank"
-                className="project-title"
-                rel="noopener"
-              >
-                Endow
-              </a>
-              <p className="project-description">
-                A creator-focused fintech platform with Banking-as-a-Service
-                wallets, storefront and revenue tracking across multiple creator
-                platforms.
-              </p>
-            </div>
+            {keyProjects.map((project) => (
+              <div className="project-item" key={project.title}>
+                <a
+                  href={project.href}
+                  target="_blank"
+                  className="project-title"
+                  rel="noopener"
+                >
+                  {project.title}
+                </a>
+                <p className="project-description">{project.description}</p>
+              </div>
+            ))}
           </section>
         </div>
       </div>

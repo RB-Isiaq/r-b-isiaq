@@ -11,9 +11,41 @@ const inter = Inter({ subsets: ['latin'] });
 const poppins = Poppins({ weight: '400', subsets: ['latin'] });
 const dm_sans = DM_Sans({ subsets: ['latin'] });
 
+const siteTitle =
+  'Isiaq Ridwan Bukola — Senior Software Engineer (Frontend & AI)';
+const siteDescription =
+  'Senior Software Engineer with 4+ years shipping production AI, fintech and SaaS platforms — real-time AI streaming for a London Stock Exchange Group partner platform, Banking-as-a-Service wallets, and full-stack NestJS, Next.js and React Native products.';
+
 export const metadata: Metadata = {
-  title: "Isiaq Ridwan Bukola's Portfolio",
-  description: 'A fullstack software developer portfolio',
+  metadataBase: new URL('https://r-b-isiaq.vercel.app'),
+  title: siteTitle,
+  description: siteDescription,
+  keywords: [
+    'Senior Software Engineer',
+    'Senior Frontend Engineer',
+    'AI Engineer',
+    'LLM integration',
+    'React',
+    'Next.js',
+    'TypeScript',
+    'NestJS',
+    'React Native',
+    'Fintech',
+    'Remote',
+  ],
+  authors: [{ name: 'Isiaq Ridwan Bukola' }],
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    type: 'website',
+    images: ['/myself-bg.png'],
+  },
+  twitter: {
+    card: 'summary',
+    title: siteTitle,
+    description: siteDescription,
+    images: ['/myself-bg.png'],
+  },
 };
 
 export default function RootLayout({
