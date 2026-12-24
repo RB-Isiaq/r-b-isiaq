@@ -1,6 +1,6 @@
 # Portfolio — Ridwan Bukola Isiaq
 
-Personal portfolio of **Ridwan Bukola Isiaq**, Frontend Software Engineer. A single-page [Next.js](https://nextjs.org/) (App Router) site presenting an overview, work experience, and selected projects, plus a standalone résumé page.
+Personal portfolio of **Ridwan Bukola Isiaq**, Senior Software Engineer (Frontend & AI). A single-page [Next.js](https://nextjs.org/) (App Router) site presenting an overview, capabilities, work experience, and selected work, plus a standalone résumé page.
 
 🔗 **Live:** [r-b-isiaq.vercel.app](https://r-b-isiaq.vercel.app/)
 
@@ -48,7 +48,7 @@ Each section is a self-contained component under `components/<Name>/`:
 - `<Name>.module.scss` — scoped styles
 - `constants.ts` — static content **and** a `TestId` object
 
-The home page (`app/page.tsx`) composes the sections: **Hero → Roles → About → Experience → Projects → Contact**, with a separate `/resume` route. Content is static and content-driven — projects live in `components/Projects/constants.ts`, shared types in `interfaces/`.
+The home page (`app/page.tsx`) composes the sections: **Hero → Roles → About → Capabilities → Experience → Projects → Contact**, with a separate `/resume` route. Content is static and content-driven — projects live in `components/Projects/constants.ts`, shared types in `interfaces/`.
 
 Tests mirror the component tree under `__tests__/` and import the same `TestId` constants rather than hardcoding selectors.
 

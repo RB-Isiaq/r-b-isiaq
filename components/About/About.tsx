@@ -1,5 +1,5 @@
 import styles from './About.module.scss';
-import { TestId, about, stackGroups } from './constants';
+import { TestId, about, credentials, stackGroups } from './constants';
 
 const About: React.FC = () => {
   return (
@@ -13,6 +13,16 @@ const About: React.FC = () => {
             <p key={paragraph.slice(0, 24)}>{paragraph}</p>
           ))}
         </div>
+        <ul className={styles.credentials} data-testid={TestId.CREDENTIALS}>
+          {credentials.map((credential) => (
+            <li key={credential.id}>
+              <span className={styles.credentialTitle}>{credential.title}</span>
+              <span className={styles.credentialDetail}>
+                {credential.detail}
+              </span>
+            </li>
+          ))}
+        </ul>
       </div>
       <div className={styles.flexTwo}>
         <h1>

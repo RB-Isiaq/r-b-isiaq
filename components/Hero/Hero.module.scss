@@ -77,6 +77,38 @@
       animation: slideInLeft 0.8s ease-out 0.4s both;
     }
 
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 620px;
+      animation: slideInLeft 0.8s ease-out 0.5s both;
+
+      .stat {
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      dt {
+        font-size: 1.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+        background-image: linear-gradient(to right, #00ffd5, #0075fa);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      dd {
+        margin: 4px 0 0;
+        font-size: 0.75rem;
+        line-height: 1.4;
+        color: #9a9a9a;
+      }
+    }
+
     .profession {
       animation: slideInLeft 0.8s ease-out 0.6s both;
 
@@ -344,6 +376,8 @@
     padding-top: 50px;
 
     .details {
+      flex: 1 1 100%;
+      min-width: 0;
       gap: 15px;
 
       .name {
@@ -353,10 +387,15 @@
 
       .role {
         font-size: 18px;
+        width: auto;
       }
 
       .summary {
         font-size: 0.9rem;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .cta {

@@ -6,12 +6,20 @@
 
   .heading {
     font-size: 40px;
-    margin: 0 auto 20px;
+    margin: 0 auto 12px;
     text-align: center;
 
     span {
       color: #578b74;
     }
+  }
+
+  .subheading {
+    text-align: center;
+    color: #9a9a9a;
+    margin: 0 auto 12px;
+    max-width: 560px;
+    line-height: 1.6;
   }
 
   .tabs {

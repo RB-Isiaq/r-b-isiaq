@@ -6,7 +6,7 @@ export const projectTimeline: IProject[] = [
     id: uuid.v7(),
     title: 'IRB Forge',
     description:
-      'A multi-tenant SaaS platform for mentorship communities — organizations, invitations, role-based access and live dashboards. Built end to end across a NestJS API, a Next.js web client and a React Native mobile app with native push notifications and silent token refresh.',
+      'A multi-tenant SaaS platform for mentorship communities that I designed and built solo, end to end. Organisations, role-based access, cohort programs, group channels and Stripe subscriptions behind a NestJS API with Redis/BullMQ job queues; a Feature-Sliced Design Next.js client; and a React Native app with native push notifications and silent token refresh.',
     imgPath: '/irb-forge.png',
     live: 'https://irb-forge-fe.vercel.app/',
     repos: [
@@ -18,7 +18,7 @@ export const projectTimeline: IProject[] = [
         href: 'https://github.com/RB-Isiaq/irb-forge-mobile/releases/latest',
       },
     ],
-    impact: 'Full-stack: NestJS API · web · native mobile',
+    impact: 'Solo build: NestJS API · Next.js web · native mobile',
     stack: [
       'NestJS',
       'Next.js',
@@ -28,6 +28,8 @@ export const projectTimeline: IProject[] = [
       'TanStack Query',
       'Zustand',
       'PostgreSQL',
+      'Redis',
+      'Stripe',
     ],
     type: 'personal',
     featured: true,
@@ -36,12 +38,13 @@ export const projectTimeline: IProject[] = [
     id: uuid.v7(),
     title: 'TradeTutor',
     description:
-      'A tutor-based trading education platform built in partnership with the London Stock Exchange Group, helping retail traders simulate strategies across hundreds of instruments — no coding required.',
+      'A trading-education platform launched in partnership with the London Stock Exchange Group. I own the frontend: AI strategy generation streamed over SSE with live progress, AI-powered signalling, leaderboards, a virtual-wallet credit system, KYC onboarding and VAT-aware billing — plus the admin console that drives plans and features without a release.',
     imgPath: '/tradetutor.png',
     live: 'https://www.londonstockexchange.com/personal-investing/tools/tradetutor-strategy-simulator/',
-    impact: '500-user beta → live across 20+ schools',
-    stack: ['React', 'Next.js', 'TypeScript'],
+    impact: 'LSEG partnership · real-time AI streaming',
+    stack: ['React', 'Vite', 'Redux Toolkit', 'React Query', 'SSE', 'Stripe'],
     type: 'client',
+    featured: true,
   },
   {
     id: uuid.v7(),
@@ -50,15 +53,15 @@ export const projectTimeline: IProject[] = [
       'A creator-focused financial management platform — tracking revenue across YouTube, Shopify, Patreon and Gumroad, with Banking-as-a-Service wallets (NGN/USD virtual accounts, cards, currency conversion, transfers), storefront and invoicing.',
     imgPath: '/endow.png',
     live: 'https://app.getendow.com/',
-    impact: 'Many creators · high transaction volume',
-    stack: ['React', 'Next.js', 'TypeScript', 'Redux'],
+    impact: 'Banking-as-a-Service · multi-currency wallets',
+    stack: ['Next.js', 'TypeScript', 'Redux Toolkit', 'Stripe', 'Flutterwave'],
     type: 'client',
   },
   {
     id: uuid.v7(),
     title: 'OurSpace',
     description:
-      'An e-commerce platform for short-term rentals where users list apartments and connect with travelers worldwide.',
+      'A short-term rental marketplace I designed and built for a client — hosts list apartments, travellers discover and book them worldwide.',
     live: 'https://www.exploreourspace.com/',
     imgPath: '/ourspace.png',
     stack: ['React', 'Next.js', 'TypeScript'],
@@ -88,33 +91,12 @@ export const projectTimeline: IProject[] = [
     id: uuid.v7(),
     title: 'Knowledge Base Scraper',
     description:
-      'A web scraping application for extracting and organizing content from blogs, websites and PDFs into a knowledge base. Next.js frontend with a Node.js backend.',
+      'A document-ingestion pipeline for AI knowledge bases. Scrapes blogs, newsletters and PDFs with bounded concurrency, strips boilerplate, converts to clean Markdown and chunks content by section, ready for embedding and retrieval (RAG).',
     imgPath: '/knowledge-base-scraper.png',
     github: 'https://github.com/RB-Isiaq/knowledge-base-scraper',
     live: 'https://web-knowledge-base-scraper.vercel.app/',
-    stack: ['Next.js', 'Node.js', 'TypeScript'],
-    type: 'personal',
-  },
-  {
-    id: uuid.v7(),
-    title: 'Uptick Talent Capstone',
-    description:
-      'Led frontend development for landing and admin CMS pages, ensuring an intuitive UI and seamless user experience.',
-    imgPath: '/Uptick.png',
-    github: 'https://github.com/RB-Isiaq/uptick-capstone/tree/develop/dev',
-    live: 'https://uptick-capstone-de2i.vercel.app/',
-    stack: ['React', 'Next.js'],
-    type: 'personal',
-  },
-  {
-    id: uuid.v7(),
-    title: 'HelpMeOut',
-    description:
-      'A screen-recording tool that lets anyone record and share step-by-step videos demonstrating how to accomplish tasks on a website — no technical know-how required.',
-    imgPath: '/help-me-out.png',
-    github: 'https://github.com/RB-Isiaq/helpMeOut',
-    live: 'https://help-me-out-alpha.vercel.app/',
-    stack: ['React', 'TypeScript'],
+    impact: 'RAG-ready ingestion: scrape → clean → chunk',
+    stack: ['Next.js', 'Express', 'TypeScript', 'Puppeteer', 'Cheerio'],
     type: 'personal',
   },
 ];
@@ -126,3 +108,9 @@ export const TestId = {
 };
 
 export const types = ['all', 'client', 'personal'];
+
+export const typeLabels: Record<string, string> = {
+  all: 'All work',
+  client: 'Client & employer',
+  personal: 'Independent builds',
+};

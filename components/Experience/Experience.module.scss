@@ -4,12 +4,20 @@
 
   .heading {
     font-size: 40px;
-    margin: 0 auto 56px;
+    margin: 0 auto 12px;
     text-align: center;
 
     span {
       color: #578b74;
     }
+  }
+
+  .subheading {
+    text-align: center;
+    color: #9a9a9a;
+    margin: 0 auto 56px;
+    max-width: 560px;
+    line-height: 1.6;
   }
 
   .timeline {
@@ -96,6 +104,40 @@
       color: #00ffd5;
     }
 
+    .type {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 2px 10px;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #c9c9c9;
+    }
+
+    .product {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #00ffd5;
+      opacity: 0.85;
+    }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+
+      .tech {
+        font-size: 0.75rem;
+        padding: 4px 10px;
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: #b5b5b5;
+      }
+    }
+
     .meta {
       display: flex;
       flex-wrap: wrap;
@@ -142,6 +184,10 @@
     padding-top: 70px;
 
     .heading {
+      font-size: 32px;
+    }
+
+    .subheading {
       margin-bottom: 40px;
     }
 
