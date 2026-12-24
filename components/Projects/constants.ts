@@ -59,6 +59,24 @@ export const projectTimeline: IProject[] = [
   },
   {
     id: uuid.v7(),
+    title: 'ClearWhy',
+    description:
+      'Interview practice for international students preparing for university credibility interviews. Timed mock interviews with video or audio recording, playback and a self-review rubric — privacy-first, with no accounts and recordings that never leave the browser.',
+    imgPath: '/clearwhy.png',
+    live: 'https://clearwhy.vercel.app',
+    impact: 'Privacy-first: local-only recording & storage',
+    stack: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'IndexedDB (Dexie)',
+      'MediaRecorder API',
+      'Playwright',
+    ],
+    type: 'personal',
+  },
+  {
+    id: uuid.v7(),
     title: 'OurSpace',
     description:
       'A short-term rental marketplace I designed and built for a client — hosts list apartments, travellers discover and book them worldwide.',

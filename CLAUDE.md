@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Personal portfolio for Isiaq Ridwan Bukola, a single-page Next.js 13 (App Router) site. The home page (`app/page.tsx`) is a vertical stack of section components (Hero → Roles → About → Capabilities → Experience → Projects → Contact), plus a separate `/resume` route.
+Personal portfolio for Ridwan Bukola Isiaq, a single-page Next.js 13 (App Router) site. The home page (`app/page.tsx`) is a vertical stack of section components (Hero → Roles → About → Capabilities → Experience → Projects → Contact), plus a separate `/resume` route.
 
 ## Commands
 

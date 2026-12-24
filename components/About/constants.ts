@@ -75,8 +75,8 @@ export const stackGroups: IStackGroup[] = [
 export const credentials: ICredential[] = [
   {
     id: 1,
-    title: 'Employee of the Year · Team Player · Culture Champion',
-    detail: 'Analytics Intelligence, 2025',
+    title: 'Employee of the Year · Team Player · 2× Culture Champion',
+    detail: 'Analytics Intelligence, 2025 – 2026',
   },
   {
     id: 2,

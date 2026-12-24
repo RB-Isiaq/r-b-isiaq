@@ -55,7 +55,7 @@ export const capabilities: ICapability[] = [
     proof: [
       'Audit-driven hardening: CSP rollout, error monitoring with PII scrubbing, Lighthouse budgets in CI',
       'Frontend planning, code reviews, architecture decisions and release handovers',
-      'Mentor at Uptick Talent Fellowship · Employee of the Year 2025',
+      'Mentor at Uptick Talent Fellowship · Employee of the Year 2025 · 2× Culture Champion',
     ],
     tags: ['CI/CD', 'Observability', 'Performance', 'Code review', 'Mentoring'],
   },
