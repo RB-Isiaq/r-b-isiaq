@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, Poppins, DM_Sans } from 'next/font/google';
 import Script from 'next/script';
+import { Analytics } from '@vercel/analytics/next';
 import { Toaster } from 'sonner';
 import Container from '@/components/Container/Container';
 import Navbar from '@/components/Navbar/Navbar';
@@ -65,6 +66,7 @@ export default function RootLayout({
           </Container>
         </main>
         <Toaster theme="dark" richColors position="top-center" />
+        <Analytics />
       </body>
       <Script
         strategy="afterInteractive"
